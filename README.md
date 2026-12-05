@@ -24,7 +24,11 @@ solução de problemas e referências.
 
 ## Validação
 
-Verifique a hierarquia dos títulos em todos os guias com:
+O CI valida a formatação Markdown, a hierarquia dos títulos e os links internos
+em pull requests. A verificação de links roda offline, sem depender da
+disponibilidade de serviços externos.
+
+Para verificar localmente a hierarquia dos títulos em todos os guias:
 
 ```bash
 python3 scripts/check_markdown_headings.py
