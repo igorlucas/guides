@@ -21,3 +21,11 @@ solução de problemas e referências.
 
 - [Autenticação do Git CLI](guias/git/autenticacao-git-cli.md)
 - [GitHub Achievements](guias/github/achievements.md)
+
+## Validação
+
+Verifique a hierarquia dos títulos em todos os guias com:
+
+```bash
+python3 scripts/check_markdown_headings.py
+```
