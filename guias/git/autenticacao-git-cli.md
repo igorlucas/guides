@@ -216,7 +216,23 @@ sem persistência em arquivos.
 
 ## Compatibilidade dos Exemplos
 
-Os exemplos deste guia utilizam sintaxe POSIX Shell.
+Os exemplos não usam um único shell universal.
+
+- Comandos do Git e SSH são independentes do shell: `git clone`, `git pull`,
+  `git push`, `ssh-keygen` e `ssh-add` podem ser usados no Bash, Zsh, Fish,
+  PowerShell ou CMD.
+- Os blocos marcados como `Bash / Zsh / Sh` usam sintaxe de variável compatível
+  com esses shells. O Bash exige expansão de variável com `$NOME`.
+- Os blocos marcados como `Fish` usam a sintaxe específica desse shell.
+- Os blocos marcados como `PowerShell` usam a sintaxe específica desse shell.
+- Os blocos marcados como `CMD` usam a sintaxe específica desse prompt.
+- `read -s -p` não é POSIX e não funciona no `sh` padrão. Use o bloco Bash
+  abaixo no Bash ou o bloco POSIX `sh` em shells compatíveis com POSIX.
+
+Comandos específicos não foram testados em todas as plataformas. Os exemplos
+de Bash, Zsh, Fish e `sh` foram testados nesta documentação; PowerShell e CMD
+não estavam disponíveis no ambiente de validação e devem ser tratados como
+variantes específicas do Windows, não como código POSIX.
 
 Funcionam diretamente em:
 
@@ -486,9 +502,12 @@ git config --unset credential.helper
 
 Sem deixar o PAT visível no comando.
 
+#### Bash
+
 ```bash
-read -s -p "GitHub PAT: " GITHUB_PAT
+read -r -s -p "GitHub PAT: " GITHUB_PAT
 echo
+export GITHUB_PAT
 ```
 
 Configurar helper:
@@ -512,13 +531,91 @@ unset GITHUB_PAT
 git config --unset credential.helper
 ```
 
+#### POSIX `sh`
+
+Esta variante usa somente recursos presentes em shells POSIX. Ela exige um
+terminal com o programa `stty`:
+
+```sh
+printf "GitHub PAT: "
+stty -echo
+IFS= read -r GITHUB_PAT
+stty echo
+printf "\n"
+export GITHUB_PAT
+```
+
+Depois, use o mesmo helper mostrado no exemplo Bash:
+
+```sh
+git config credential.helper \
+'!f() { echo username=x-access-token; echo "password=$GITHUB_PAT"; }; f'
+```
+
+Limpe os dados ao terminar:
+
+```sh
+unset GITHUB_PAT
+
+git config --unset credential.helper
+```
+
+#### Fish
+
+```fish
+read -sP "GitHub PAT: " GITHUB_PAT
+set -x GITHUB_PAT $GITHUB_PAT
+```
+
+O helper `!f() { ... }` usa sintaxe de shell POSIX e não é um bloco Fish.
+Depois de exportar a variável no Fish, ele pode ser configurado pelo mesmo
+comando mostrado em Bash ou `sh`:
+
+```fish
+git config credential.helper \
+'!f() { echo username=x-access-token; echo "password=$GITHUB_PAT"; }; f'
+```
+
+Limpe os dados ao terminar:
+
+```fish
+set -e GITHUB_PAT
+
+git config --unset credential.helper
+```
+
+#### PowerShell
+
+O helper `!f() { ... }` não é executado diretamente pelo PowerShell nativo.
+Use uma entrada segura e remova a variável ao terminar:
+
+```powershell
+$securePat = Read-Host "GitHub PAT" -AsSecureString
+$env:GITHUB_PAT = [Net.NetworkCredential]::new("", $securePat).Password
+```
+
+Em seguida, use o Credential Manager ou defina a variável apenas para o
+processo atual do Git:
+
+```powershell
+git clone https://github.com/acme-finance/api-pagamentos.git
+
+Remove-Item Env:GITHUB_PAT
+```
+
+O exemplo acima não configura um helper; `git clone` continuará seguindo o
+comportamento normal do Credential Manager instalado.
+
 ---
 
 ### Utilização para Apenas um Comando
 
+#### Bash
+
 ```bash
-read -s -p "GitHub PAT: " GITHUB_PAT
+read -r -s -p "GitHub PAT: " GITHUB_PAT
 echo
+export GITHUB_PAT
 
 git \
 -c credential.helper='!f() { echo username=x-access-token; echo "password='"$GITHUB_PAT"'"; }; f' \
@@ -831,10 +928,11 @@ PAT
 
 ## TL;DR
 
-Uso ocasional:
+Uso ocasional no Bash:
 
 ```bash
-read -s -p "GitHub PAT: " GITHUB_PAT && echo
+read -r -s -p "GitHub PAT: " GITHUB_PAT && echo
+export GITHUB_PAT
 
 git \
 -c credential.helper='!f() { echo username=x-access-token; echo "password='"$GITHUB_PAT"'"; }; f' \
