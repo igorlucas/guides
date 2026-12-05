@@ -15,7 +15,7 @@ O objetivo é explicar os conceitos e fornecer exemplos práticos para uso no di
 
 ---
 
-# Conceito Fundamental
+## Conceito Fundamental
 
 Uma dúvida muito comum é:
 
@@ -57,11 +57,11 @@ O responsável por validar suas credenciais é o repositório remoto:
 
 ---
 
-# Métodos de Autenticação Mais Utilizados Atualmente
+## Métodos de Autenticação Mais Utilizados Atualmente
 
 Atualmente existem três formas principais de autenticação.
 
-## 1. Login via Navegador (OAuth / Device Flow)
+### 1. Login via Navegador (OAuth / Device Flow)
 
 Experiência mais comum para usuários finais.
 
@@ -90,7 +90,7 @@ Exemplos:
 - Azure CLI
 - Ferramentas corporativas integradas a SSO
 
-### Vantagens
+#### Vantagens
 
 ✅ Não exige copiar tokens
 
@@ -102,7 +102,7 @@ Exemplos:
 
 ---
 
-## 2. Personal Access Token (PAT)
+### 2. Personal Access Token (PAT)
 
 Substitui o uso de senha em conexões HTTPS.
 
@@ -118,7 +118,7 @@ PAT
 Provedor remoto
 ```
 
-### Vantagens
+#### Vantagens
 
 ✅ Fácil de automatizar
 
@@ -128,7 +128,7 @@ Provedor remoto
 
 ✅ Compatível com praticamente qualquer ambiente
 
-### Desvantagens
+#### Desvantagens
 
 ⚠️ Necessidade de gerenciar o token
 
@@ -136,7 +136,7 @@ Provedor remoto
 
 ---
 
-## 3. SSH
+### 3. SSH
 
 Muito utilizado por desenvolvedores e equipes técnicas.
 
@@ -152,7 +152,7 @@ SSH Agent
 Provedor remoto
 ```
 
-### Vantagens
+#### Vantagens
 
 ✅ Excelente para uso diário
 
@@ -164,9 +164,9 @@ Provedor remoto
 
 ---
 
-# Qual Método Escolher?
+## Qual Método Escolher?
 
-## Desenvolvedor utilizando Git diariamente
+### Desenvolvedor utilizando Git diariamente
 
 Recomendação:
 
@@ -182,7 +182,7 @@ Credential Manager
 
 ---
 
-## Usuários Corporativos com SSO e MFA
+### Usuários Corporativos com SSO e MFA
 
 Recomendação:
 
@@ -192,7 +192,7 @@ Login via navegador
 
 ---
 
-## Scripts e Automações
+### Scripts e Automações
 
 Recomendação:
 
@@ -202,7 +202,7 @@ PAT
 
 ---
 
-## Ambientes Temporários
+### Ambientes Temporários
 
 Recomendação:
 
@@ -214,7 +214,7 @@ sem persistência em arquivos.
 
 ---
 
-# Compatibilidade dos Exemplos
+## Compatibilidade dos Exemplos
 
 Os exemplos deste guia utilizam sintaxe POSIX Shell.
 
@@ -242,9 +242,9 @@ Podem exigir adaptação em:
 
 ---
 
-# Como Descobrir Qual Shell Está em Uso
+## Como Descobrir Qual Shell Está em Uso
 
-## Linux / macOS / Git Bash / WSL
+### Linux / macOS / Git Bash / WSL
 
 ```bash
 echo $SHELL
@@ -264,7 +264,7 @@ ou
 
 ---
 
-## Fish
+### Fish
 
 ```fish
 echo $SHELL
@@ -272,7 +272,7 @@ echo $SHELL
 
 ---
 
-## PowerShell
+### PowerShell
 
 ```powershell
 $PSVersionTable
@@ -280,7 +280,7 @@ $PSVersionTable
 
 ---
 
-## CMD
+### CMD
 
 ```cmd
 echo %COMSPEC%
@@ -294,7 +294,7 @@ C:\Windows\System32\cmd.exe
 
 ---
 
-# Como o Git Utiliza um PAT?
+## Como o Git Utiliza um PAT?
 
 Ao executar:
 
@@ -310,7 +310,7 @@ As opções mais comuns são:
 
 ---
 
-## Opção A - Git Solicita as Credenciais
+### Opção A - Git Solicita as Credenciais
 
 ```bash
 git clone https://github.com/acme-finance/api-pagamentos.git
@@ -344,7 +344,7 @@ github_pat_xxxxxxxxxxxxxxxxxxxxxxxxx
 
 ---
 
-## Opção B - PAT Fornecido por Helper
+### Opção B - PAT Fornecido por Helper
 
 Primeiro o PAT é armazenado em uma variável:
 
@@ -381,7 +381,7 @@ GitHub
 
 ---
 
-## Opção C - Credential Manager
+### Opção C - Credential Manager
 
 Você executa:
 
@@ -407,7 +407,7 @@ Token seguro
 
 ---
 
-## Opção D - SSH
+### Opção D - SSH
 
 Nenhum PAT é utilizado.
 
@@ -429,11 +429,11 @@ GitHub
 
 ---
 
-# HTTPS + PAT
+## HTTPS + PAT
 
-## PAT Temporário via Variável de Ambiente
+### PAT Temporário via Variável de Ambiente
 
-### Exemplo Didático
+#### Exemplo Didático
 
 ⚠️ O token abaixo é fictício.
 
@@ -482,7 +482,7 @@ git config --unset credential.helper
 
 ---
 
-## PAT Informado Interativamente
+### PAT Informado Interativamente
 
 Sem deixar o PAT visível no comando.
 
@@ -514,7 +514,7 @@ git config --unset credential.helper
 
 ---
 
-## Utilização para Apenas um Comando
+### Utilização para Apenas um Comando
 
 ```bash
 read -s -p "GitHub PAT: " GITHUB_PAT
@@ -529,9 +529,9 @@ unset GITHUB_PAT
 
 ---
 
-# SSH (Recomendado para Uso Diário)
+## SSH (Recomendado para Uso Diário)
 
-## Verificar se já existem chaves
+### Verificar se já existem chaves
 
 Linux/macOS/Git Bash:
 
@@ -547,7 +547,7 @@ Get-ChildItem $HOME\.ssh
 
 ---
 
-## Gerar uma chave SSH
+### Gerar uma chave SSH
 
 ```bash
 ssh-keygen -t ed25519 -C "joao.silva@acme-finance.com"
@@ -563,7 +563,7 @@ Exemplo:
 
 ---
 
-## Iniciar SSH Agent
+### Iniciar SSH Agent
 
 ```bash
 eval "$(ssh-agent -s)"
@@ -577,7 +577,7 @@ ssh-add ~/.ssh/id_ed25519
 
 ---
 
-## Exibir chave pública
+### Exibir chave pública
 
 Linux/macOS/Git Bash:
 
@@ -599,7 +599,7 @@ ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIExemplo1234567890abcdef joao.silva@acme-fin
 
 ---
 
-## Adicionar chave ao GitHub
+### Adicionar chave ao GitHub
 
 Acesse:
 
@@ -613,7 +613,7 @@ Cole a chave pública.
 
 ---
 
-## Testar conexão
+### Testar conexão
 
 ```bash
 ssh -T git@github.com
@@ -627,7 +627,7 @@ Hi username! You've successfully authenticated.
 
 ---
 
-## Clonar utilizando SSH
+### Clonar utilizando SSH
 
 HTTPS:
 
@@ -649,9 +649,9 @@ git clone git@github.com:acme-finance/api-pagamentos.git
 
 ---
 
-# Variáveis de Ambiente por Shell
+## Variáveis de Ambiente por Shell
 
-## Bash / Zsh / Sh
+### Bash / Zsh / Sh
 
 ```bash
 export GITHUB_PAT="<SEU_PAT>"
@@ -671,7 +671,7 @@ unset GITHUB_PAT
 
 ---
 
-## Fish
+### Fish
 
 ```fish
 set -x GITHUB_PAT "<SEU_PAT>"
@@ -691,7 +691,7 @@ set -e GITHUB_PAT
 
 ---
 
-## PowerShell
+### PowerShell
 
 ```powershell
 $env:GITHUB_PAT="<SEU_PAT>"
@@ -711,7 +711,7 @@ Remove-Item Env:GITHUB_PAT
 
 ---
 
-## CMD
+### CMD
 
 ```cmd
 set GITHUB_PAT=<SEU_PAT>
@@ -731,9 +731,9 @@ set GITHUB_PAT=
 
 ---
 
-# O Que Evitar
+## O Que Evitar
 
-## ❌ PAT na URL
+### ❌ PAT na URL
 
 Embora algumas plataformas permitam isso:
 
@@ -759,7 +759,7 @@ O PAT pode ficar exposto em:
 
 ---
 
-## ❌ PAT Persistido em Arquivos
+### ❌ PAT Persistido em Arquivos
 
 Evite armazenar PAT em:
 
@@ -773,7 +773,7 @@ Evite armazenar PAT em:
 
 ---
 
-## ❌ Commitar Tokens Acidentalmente
+### ❌ Commitar Tokens Acidentalmente
 
 Antes de enviar alterações:
 
@@ -785,7 +785,7 @@ e revise o conteúdo cuidadosamente.
 
 ---
 
-# Comparação dos Métodos
+## Comparação dos Métodos
 
 | Método | Uso Diário | Automação | Facilidade |
 |----------|----------|----------|----------|
@@ -795,9 +795,9 @@ e revise o conteúdo cuidadosamente.
 
 ---
 
-# Recomendação Final
+## Recomendação Final
 
-## Melhor experiência para usuários corporativos
+### Melhor experiência para usuários corporativos
 
 ```text
 Login via navegador
@@ -813,7 +813,7 @@ Azure CLI
 
 ---
 
-## Melhor experiência para desenvolvedores
+### Melhor experiência para desenvolvedores
 
 ```text
 SSH
@@ -821,7 +821,7 @@ SSH
 
 ---
 
-## Melhor opção para automação
+### Melhor opção para automação
 
 ```text
 PAT
@@ -829,7 +829,7 @@ PAT
 
 ---
 
-# TL;DR
+## TL;DR
 
 Uso ocasional:
 
