@@ -1,12 +1,12 @@
 # Guia de GitHub Achievements
 
-Este documento reúne os principais Achievements (conquistas) disponíveis no GitHub, o que é necessário para obtê-los e sugestões práticas para alcançá-los. Algumas conquistas históricas foram aposentadas e não podem mais ser obtidas. 【1-b4bd3d】【2-db1378】【3-54874a】
+Este guia separa conquistas disponíveis, históricas e incertas. As regras dos achievements podem mudar sem aparecer na documentação oficial de perfil do GitHub, então números e métodos abaixo não devem ser tratados como garantidos.
 
-Os selos abaixo são carregados diretamente dos servidores de imagens do GitHub; não há cópias das imagens armazenadas neste repositório. A lista de referência foi consultada no catálogo comunitário [Omni-HuB/all-github-badges](https://github.com/Omni-HuB/all-github-badges), que declara licença CC0 1.0. Essa licença do catálogo não implica uma licença para as imagens oficiais do GitHub.
+**Data da última verificação:** 2026-12-05.
 
----
+> Os badges são carregados diretamente dos servidores de imagens do GitHub. As imagens não são armazenadas neste repositório.
 
-## Como Ver Seus Achievements
+## Como verificar no GitHub
 
 Acesse:
 
@@ -16,470 +16,168 @@ GitHub
 → Achievements
 ```
 
-Ou diretamente pelo seu perfil.
+As configurações públicas também podem ser vistas em [Personalize seu perfil](https://docs.github.com/en/account-and-profile/tutorials/personalize-your-profile).
 
----
+## Status dos itens
 
-## Achievement: Pull Shark <img src="https://github.githubassets.com/images/modules/profile/achievements/pull-shark-default.png" alt="Selo Pull Shark" width="32">
+| Achievement | Status em 2026-12-05 | Fonte | Observação |
+|---|---|---|---|
+| Pull Shark | **Não confirmado oficialmente** | [Catálogo comunitário](https://github.com/Omni-HuB/all-github-badges) | Pode ser exibido no perfil; requisitos abaixo são comunitários e não oficiais |
+| Pair Extraordinaire | **Não confirmado oficialmente** | [Catálogo comunitário](https://github.com/Omni-HuB/all-github-badges) | Pode ser exibido no perfil; requisitos abaixo são comunitários e não oficiais |
+| Quickdraw | **Não confirmado oficialmente** | [Catálogo comunitário](https://github.com/Omni-HuB/all-github-badges) | Pode ser exibido no perfil; regras comunitárias não verificadas oficialmente |
+| Starstruck | **Não confirmado oficialmente** | [Catálogo comunitário](https://github.com/Omni-HuB/all-github-badges) | Pode ser exibido no perfil; requisitos abaixo são comunitários e não oficiais |
+| YOLO | **Não confirmado oficialmente** | [Catálogo comunitário](https://github.com/Omni-HuB/all-github-badges) | Pode ser exibido no perfil; não existe requisito oficial publicado identificado |
+| Galaxy Brain | **Incerto** | [Catálogo comunitário](https://github.com/Omni-HuB/all-github-badges) | Disponibilidade e regras variaram; não usar como requisito confirmado |
+| Public Sponsor | **Não confirmado oficialmente** | [Catálogo comunitário](https://github.com/Omni-HuB/all-github-badges); [GitHub Sponsors](https://docs.github.com/en/sponsors) | O patrocínio é uma ação oficial; a associação ao achievement não foi confirmada pela documentação oficial |
+| Heart On Your Sleeve | **Incerto** | [Catálogo comunitário](https://github.com/Omni-HuB/all-github-badges) | O catálogo informa teste em andamento; disponibilidade não confirmada oficialmente |
+| Open Sourcerer | **Incerto** | [Catálogo comunitário](https://github.com/Omni-HuB/all-github-badges) | Disponibilidade não confirmada oficialmente |
+| Arctic Code Vault Contributor | **Histórico, não disponível** | [Catálogo comunitário](https://github.com/Omni-HuB/all-github-badges) | Concedido por contribuição no arquivo do código em 2020 |
+| Mars 2020 Contributor | **Histórico, não disponível** | [Catálogo comunitário](https://github.com/Omni-HuB/all-github-badges) | Concedido por participação relacionada à missão em 2020 |
 
-### Descrição
+## Achievements comunitariamente documentados
 
-Concedido para usuários que possuem Pull Requests mergeados. Possui múltiplos níveis. 【1-b4bd3d】【2-db1378】
+### Pull Shark
 
-### Como Obter
+<img src="https://github.githubassets.com/images/modules/profile/achievements/pull-shark-default.png" alt="Selo Pull Shark" width="32">
 
-Criar Pull Requests que sejam aceitos e mergeados.
+- **Status:** não confirmado oficialmente.
+- **Fonte:** [Catálogo comunitário](https://github.com/Omni-HuB/all-github-badges).
+- **Verificado em:** 2026-12-05.
+- **Informação comunitária:** Pull Requests mergeados; níveis históricos informados como 2, 16, 128 e 1024 PRs.
+- **Verificação oficial adicional:** [Criação de Pull Requests](https://docs.github.com/en/pull-requests/how-tos/create-pull-requests/creating-a-pull-request) e [merge de Pull Requests](https://docs.github.com/en/pull-requests/how-tos/merge-and-close-pull-requests/merging-a-pull-request).
 
-#### Exemplo
+Os níveis devem ser usados apenas como referência histórica. Não há confirmação oficial atual dos limites.
 
-```text
-Criar Branch
-↓
-Realizar Commit
-↓
-Abrir Pull Request
-↓
-Merge
-```
+### Pair Extraordinaire
 
----
+<img src="https://github.githubassets.com/images/modules/profile/achievements/pair-extraordinaire-default.png" alt="Selo Pair Extraordinaire" width="32">
 
-### Níveis
+- **Status:** não confirmado oficialmente.
+- **Fonte:** [Catálogo comunitário](https://github.com/Omni-HuB/all-github-badges).
+- **Verificado em:** 2026-12-05.
+- **Informação comunitária:** relacionada a Pull Requests mergeados com commits coautorados; níveis históricos informados como 1, 10, 24 e 48 PRs.
+- **Verificação oficial adicional:** [Criar um commit com múltiplos autores](https://docs.github.com/en/pull-requests/how-tos/commit-changes/creating-a-commit-with-multiple-authors).
 
-| Nível | Requisito |
-|---------|---------|
-| Base | 2 PRs mergeados |
-| Bronze | 16 PRs mergeados |
-| Silver | 128 PRs mergeados |
-| Gold | 1024 PRs mergeados |
+Os níveis devem ser usados apenas como referência histórica. Não há confirmação oficial atual dos limites.
 
-【2-db1378】【4-dda1e8】
+### Quickdraw
 
----
+<img src="https://github.githubassets.com/images/modules/profile/achievements/quickdraw-default.png" alt="Selo Quickdraw" width="32">
 
-### Plano de Ação
+- **Status:** não confirmado oficialmente.
+- **Fonte:** [Catálogo comunitário](https://github.com/Omni-HuB/all-github-badges).
+- **Verificado em:** 2026-12-05.
+- **Informação comunitária:** fechar uma Issue ou Pull Request em menos de 5 minutos após sua criação.
 
-Criar um repositório pessoal:
+Esse prazo é informação comunitária e pode ter sido alterado.
 
-```text
-github-achievement-lab
-```
+### Starstruck
 
-Fazer pequenas alterações:
+<img src="https://github.githubassets.com/images/modules/profile/achievements/starstruck-default.png" alt="Selo Starstruck" width="32">
 
-```text
-README
-Documentação
-Exemplos
-Scripts
-```
+- **Status:** não confirmado oficialmente.
+- **Fonte:** [Catálogo comunitário](https://github.com/Omni-HuB/all-github-badges).
+- **Verificado em:** 2026-12-05.
+- **Informação comunitária:** repositório próprio com 16, 128, 512 ou 4096 estrelas.
+- **Verificação oficial adicional:** [Sobre estrelas](https://docs.github.com/en/get-started/exploring-projects-on-github/saving-repositories-with-stars).
 
-Abrir PRs regularmente.
+Os níveis devem ser usados apenas como referência histórica. Não há confirmação oficial atual dos limites.
 
----
+### YOLO
 
-## Achievement: Pair Extraordinaire <img src="https://github.githubassets.com/images/modules/profile/achievements/pair-extraordinaire-default.png" alt="Selo Pair Extraordinaire" width="32">
+<img src="https://github.githubassets.com/images/modules/profile/achievements/yolo-default.png" alt="Selo YOLO" width="32">
 
-### Descrição
+- **Status:** não confirmado oficialmente.
+- **Fonte:** [Catálogo comunitário](https://github.com/Omni-HuB/all-github-badges).
+- **Verificado em:** 2026-12-05.
+- **Informação comunitária:** merge de Pull Request sem revisão.
 
-Concedido para Pull Requests mergeados contendo commits coauturados. Possui múltiplos níveis. 【1-b4bd3d】【2-db1378】
+Não automatize merges para tentar obter o selo sem a revisão exigida pelo processo do repositório.
 
----
+### Public Sponsor
 
-### Como Obter
+<img src="https://github.githubassets.com/images/modules/profile/achievements/public-sponsor-default.png" alt="Selo Public Sponsor" width="32">
 
-Criar commits utilizando:
+- **Status:** não confirmado oficialmente como achievement.
+- **Fonte:** [Catálogo comunitário](https://github.com/Omni-HuB/all-github-badges); [Documentação oficial do GitHub Sponsors](https://docs.github.com/en/sponsors).
+- **Verificado em:** 2026-12-05.
+- **Informação comunitária:** concedido por patrocínio ativo.
 
-```text
-Co-authored-by:
-```
+Patrocinar um projeto é uma ação oficial suportada pelo GitHub, mas a documentação oficial atual não confirma os critérios específicos deste achievement.
 
-Exemplo:
+## Achievements incertos
 
-```text
-Co-authored-by: João Silva <joao@empresa.com>
-```
+### Galaxy Brain
 
-Após o merge do PR o progresso será contabilizado.
+- **Status:** incerto.
+- **Fonte:** [Catálogo comunitário](https://github.com/Omni-HuB/all-github-badges).
+- **Verificado em:** 2026-12-05.
+- **Informação histórica:** respostas aceitas em GitHub Discussions, com níveis comunitariamente registrados em 2, 8, 16 e 32 respostas.
+- **Motivo da incerteza:** o GitHub mudou regras dessa categoria ao longo do tempo; não há documentação oficial atual encontrada para confirmar disponibilidade ou limites.
 
----
+Não apresente esta conquista nem seus níveis como requisitos confirmados.
 
-### Níveis
+### Heart On Your Sleeve
 
-| Nível | Requisito |
-|---------|---------|
-| Base | 1 PR coauturado |
-| Bronze | 10 PRs coauturados |
-| Silver | 24 PRs coauturados |
-| Gold | 48 PRs coauturados |
+<img src="https://github.githubassets.com/images/modules/profile/achievements/heart-on-your-sleeve-default.png" alt="Selo Heart On Your Sleeve" width="32">
 
-【2-db1378】【4-dda1e8】
+- **Status:** incerto; o catálogo comunitário o identifica como estando em teste.
+- **Fonte:** [Catálogo comunitário](https://github.com/Omni-HuB/all-github-badges).
+- **Verificado em:** 2026-12-05.
+- **Informação histórica:** reação com emoji ❤️.
 
----
+Não confirme esta conquista como disponível ou obtenível.
 
-### Plano de Ação
+### Open Sourcerer
 
-- Trabalhar com um colega.
-- Realizar pair programming.
-- Adicionar coautoria aos commits.
-- Criar PRs pequenos e frequentes.
+<img src="https://github.githubassets.com/images/modules/profile/achievements/open-sourcerer-default.png" alt="Selo Open Sourcerer" width="32">
 
----
+- **Status:** incerto.
+- **Fonte:** [Catálogo comunitário](https://github.com/Omni-HuB/all-github-badges).
+- **Verificado em:** 2026-12-05.
+- **Informação histórica:** Pull Requests aceitos em múltiplos projetos open source.
 
-## Achievement: Quickdraw <img src="https://github.githubassets.com/images/modules/profile/achievements/quickdraw-default.png" alt="Selo Quickdraw" width="32">
+Não confirme critérios de projetos, quantidade ou disponibilidade atual.
 
-### Descrição
+## Achievements históricos
 
-Concedido quando uma Issue ou Pull Request é fechada em menos de 5 minutos após sua criação. 【1-b4bd3d】【3-54874a】
+### Arctic Code Vault Contributor
 
----
+<img src="https://github.githubassets.com/images/modules/profile/achievements/arctic-code-vault-contributor-default.png" alt="Selo Arctic Code Vault Contributor" width="32">
 
-### Como Obter
+- **Status:** histórico; não disponível para novas obtenções.
+- **Fonte:** [Catálogo comunitário](https://github.com/Omni-HuB/all-github-badges).
+- **Verificado em:** 2026-12-05.
+- **Referência oficial relacionada:** [GitHub Archive Program](https://archiveprogram.github.com/).
 
-Criar uma Issue:
+### Mars 2020 Contributor
 
-```text
-Teste Quickdraw
-```
+<img src="https://github.githubassets.com/images/modules/profile/achievements/mars-2020-contributor-default.png" alt="Selo Mars 2020 Contributor" width="32">
 
-Fechar imediatamente.
+- **Status:** histórico; não disponível para novas obtenções.
+- **Fonte:** [Catálogo comunitário](https://github.com/Omni-HuB/all-github-badges).
+- **Verificado em:** 2026-12-05.
+- **Observação:** concedido por contribuições relacionadas aos projetos utilizados na missão Mars 2020.
 
-Ou:
+## Checklist pessoal seguro
 
-Criar um Pull Request e fechá-lo rapidamente.
+Use este checklist apenas para ações válidas no repositório; não como garantia de obter um achievement:
 
----
+- [ ] Criar Pull Requests em conformidade com os processos do projeto.
+- [ ] Usar coautoria em commits somente quando o trabalho foi realizado em parceria.
+- [ ] Fechar uma Issue ou Pull Request corretamente, sem contornar regras do repositório.
+- [ ] Publicar um projeto útil e público.
+- [ ] Verificar diretamente a lista de achievements no próprio perfil.
+- [ ] Confirmar qualquer regra adicional na documentação oficial do GitHub antes de tentar.
 
-### Plano de Ação
+Não inclui os achievements históricos no checklist como objetivos atuais.
 
-```text
-Criar Issue
-↓
-Fechar em menos de 5 minutos
-```
+## Fontes
 
-Resultado esperado:
-
-```text
-Quickdraw
-```
-
----
-
-## Achievement: Starstruck <img src="https://github.githubassets.com/images/modules/profile/achievements/starstruck-default.png" alt="Selo Starstruck" width="32">
-
-### Descrição
-
-Concedido quando um repositório criado por você alcança determinada quantidade de estrelas. Possui múltiplos níveis. 【1-b4bd3d】【2-db1378】
-
----
-
-### Níveis
-
-| Nível | Requisito |
-|---------|---------|
-| Base | 16 estrelas |
-| Bronze | 128 estrelas |
-| Silver | 512 estrelas |
-| Gold | 4096 estrelas |
-
-【1-b4bd3d】【4-dda1e8】
-
----
-
-### Como Obter
-
-Criar projetos úteis e públicos.
-
-Exemplos:
-
-```text
-Documentação
-Tutoriais
-Ferramentas CLI
-Scripts DevOps
-Templates Terraform
-Templates GitHub Actions
-```
-
----
-
-### Plano de Ação
-
-Meta inicial:
-
-```text
-16 estrelas
-```
-
-Ações:
-
-- README de qualidade
-- Boa documentação
-- Licença
-- Exemplos de uso
-- Divulgação em LinkedIn
-- Divulgação em comunidades técnicas
-
----
-
-## Achievement: YOLO <img src="https://github.githubassets.com/images/modules/profile/achievements/yolo-default.png" alt="Selo YOLO" width="32">
-
-### Descrição
-
-Concedido quando você realiza merge de um Pull Request sem revisão de código. 【3-54874a】【4-dda1e8】
-
----
-
-### Como Obter
-
-Fluxo:
-
-```text
-Criar Branch
-↓
-Commit
-↓
-Abrir PR
-↓
-Merge sem Review
-```
-
----
-
-### Plano de Ação
-
-Criar um repositório de testes:
-
-```text
-github-achievement-playground
-```
-
-Abrir um PR simples.
-
-Realizar merge diretamente.
-
----
-
-## Achievement: Galaxy Brain <img src="https://github.githubassets.com/images/modules/profile/achievements/galaxy-brain-default.png" alt="Selo Galaxy Brain" width="32">
-
-### Descrição
-
-Relacionado a respostas aceitas em GitHub Discussions. Possui múltiplos níveis. 【1-b4bd3d】【4-dda1e8】
-
----
-
-### Níveis
-
-| Nível | Requisito |
-|---------|---------|
-| Base | 2 respostas aceitas |
-| Bronze | 8 respostas aceitas |
-| Silver | 16 respostas aceitas |
-| Gold | 32 respostas aceitas |
-
-【2-db1378】【4-dda1e8】
-
----
-
-### Como Obter
-
-Responder perguntas em Discussions e ter respostas marcadas como solução.
-
----
-
-### Observação
-
-O GitHub realizou mudanças na forma de obtenção deste Achievement e seu status já variou ao longo do tempo. Consulte a documentação atual do GitHub caso esteja perseguindo esta badge especificamente. 【3-54874a】【4-dda1e8】
-
----
-
-## Achievement: Public Sponsor <img src="https://github.githubassets.com/images/modules/profile/achievements/public-sponsor-default.png" alt="Selo Public Sponsor" width="32">
-
-### Descrição
-
-Concedido para usuários que patrocinam projetos através do GitHub Sponsors. 【3-54874a】【4-dda1e8】
-
----
-
-### Como Obter
-
-Realizar um patrocínio ativo através de:
-
-```text
-GitHub Sponsors
-```
-
----
-
-### Plano de Ação
-
-Selecionar um projeto open source utilizado por você.
-
-Realizar um patrocínio recorrente.
-
----
-
-## Achievement: Heart On Your Sleeve <img src="https://github.githubassets.com/images/modules/profile/achievements/heart-on-your-sleeve-default.png" alt="Selo Heart On Your Sleeve" width="32">
-
-### Descrição
-
-Relacionada a reações com emoji ❤️. O status desta conquista mudou ao longo do tempo e sua disponibilidade pode variar. 【2-db1378】【4-dda1e8】
-
----
-
-### Como Obter
-
-Historicamente:
-
-```text
-Adicionar reações ❤️ em conteúdos do GitHub
-```
-
----
-
-### Observação
-
-Atualmente a obtenção desta conquista pode estar indisponível dependendo das regras vigentes do GitHub. 【2-db1378】【4-dda1e8】
-
----
-
-## Achievement: Open Sourcerer <img src="https://github.githubassets.com/images/modules/profile/achievements/open-sourcerer-default.png" alt="Selo Open Sourcerer" width="32">
-
-### Descrição
-
-Relacionada a Pull Requests aceitos em múltiplos projetos open source. Seu status também variou ao longo do tempo. 【2-db1378】【4-dda1e8】
-
----
-
-### Como Obter
-
-Historicamente:
-
-```text
-Contribuir para múltiplos projetos open source públicos
-```
-
----
-
-### Observação
-
-Verifique a disponibilidade atual diretamente no GitHub. 【2-db1378】【4-dda1e8】
-
----
-
-## Achievements Históricos (Não Disponíveis)
-
-### Arctic Code Vault Contributor <img src="https://github.githubassets.com/images/modules/profile/achievements/arctic-code-vault-contributor-default.png" alt="Selo Arctic Code Vault Contributor" width="32">
-
-Concedido para contribuições incluídas no programa de arquivamento do GitHub em 2020. Não pode mais ser obtido. 【3-54874a】【4-dda1e8】
-
----
-
-### Mars 2020 Contributor <img src="https://github.githubassets.com/images/modules/profile/achievements/mars-2020-contributor-default.png" alt="Selo Mars 2020 Contributor" width="32">
-
-Concedido para contribuições relacionadas aos projetos utilizados na missão Mars 2020. Não pode mais ser obtido. 【3-54874a】【4-dda1e8】
-
----
-
-## Ranking de Facilidade
-
-### Muito Fácil
-
-✅ Quickdraw
-
-✅ YOLO
-
----
-
-### Fácil
-
-✅ Pull Shark
-
-✅ Pair Extraordinaire
-
-✅ Public Sponsor
-
----
-
-### Médio
-
-✅ Starstruck
-
----
-
-### Difícil
-
-✅ Galaxy Brain
-
-✅ Open Sourcerer
-
----
-
-## Plano de Execução Recomendado
-
-### Semana 1
-
-Objetivo:
-
-```text
-Quickdraw
-YOLO
-Pull Shark
-```
-
----
-
-### Semana 2
-
-Objetivo:
-
-```text
-Pair Extraordinaire
-```
-
----
-
-### Semana 3
-
-Objetivo:
-
-```text
-Publicar 1 projeto open source
-```
-
----
-
-### Semana 4
-
-Objetivo:
-
-```text
-Starstruck
-Meta: 16 estrelas
-```
-
----
-
-## Checklist Pessoal
-
-- [ ] Quickdraw
-- [ ] YOLO
-- [ ] Pull Shark Base
-- [ ] Pull Shark Bronze
-- [ ] Pair Extraordinaire Base
-- [ ] Pair Extraordinaire Bronze
-- [ ] Starstruck Base
-- [ ] Galaxy Brain Base
-- [ ] Public Sponsor
-- [ ] Heart On Your Sleeve
-- [ ] Open Sourcerer
-- [ ] Arctic Code Vault (Histórico)
-- [ ] Mars 2020 Contributor (Histórico)
-
----
-
-## Fontes das imagens
-
-- [Catálogo comunitário de badges e achievements](https://github.com/Omni-HuB/all-github-badges) (CC0 1.0; última atualização do conteúdo em maio de 2024)
-- Imagens hospedadas pelo GitHub, por exemplo, o selo [Pull Shark](https://github.githubassets.com/images/modules/profile/achievements/pull-shark-default.png)
+- [Personalize seu perfil](https://docs.github.com/en/account-and-profile/tutorials/personalize-your-profile) — documentação oficial.
+- [Criação de Pull Requests](https://docs.github.com/en/pull-requests/how-tos/create-pull-requests/creating-a-pull-request) — documentação oficial.
+- [Merge de Pull Requests](https://docs.github.com/en/pull-requests/how-tos/merge-and-close-pull-requests/merging-a-pull-request) — documentação oficial.
+- [Sobre estrelas](https://docs.github.com/en/get-started/exploring-projects-on-github/saving-repositories-with-stars) — documentação oficial.
+- [GitHub Sponsors](https://docs.github.com/en/sponsors) — documentação oficial.
+- [GitHub Archive Program](https://archiveprogram.github.com/) — referência oficial histórica.
+- [Catálogo comunitário de badges e achievements](https://github.com/Omni-HuB/all-github-badges) — fonte comunitária (CC0 1.0; conteúdo informado como atualizado em maio de 2024).
